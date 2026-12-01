@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "server": "https://epinions-sounds-consumer-has.trycloudflare.com",
-  "admin_url": "https://epinions-sounds-consumer-has.trycloudflare.com/admin",
-  "public_url": "https://epinions-sounds-consumer-has.trycloudflare.com/",
-  "updated_at": "2026-12-01T14:56:29.440139+00:00"
+  "server": "https://testing-listings-costs-headlines.trycloudflare.com",
+  "admin_url": "https://testing-listings-costs-headlines.trycloudflare.com/admin",
+  "public_url": "https://testing-listings-costs-headlines.trycloudflare.com/",
+  "updated_at": "2026-12-01T15:28:55.220238+00:00"
 }
